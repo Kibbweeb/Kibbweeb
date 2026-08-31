@@ -25,7 +25,7 @@
 ### 🛠️ Skills & Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,svelte,tailwind,docker,postgres,opencv,git,github" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,svelte,tailwind,docker,postgres,supabase,opencv,git,github" />
 </p>
 
 ---
@@ -33,12 +33,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kibbweeb&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="streak-stats.demolab.com/api/?user=Kibbweeb&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kibbweeb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Kibbweeb&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kibbweeb&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kibbweeb&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 ---
